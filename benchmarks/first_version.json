@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-28",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "python": "3.12.16",
+  "compiler": "clang version 22.1.8",
+  "rounds": 200,
+  "first_version": "afa8571",
+  "medians": [
+    {
+      "text": "short message",
+      "first_us": [
+        3.4,
+        3.4,
+        3.5,
+        3.3,
+        3.0,
+        3.2,
+        2.6
+      ],
+      "now_us": [
+        6.9,
+        6.7,
+        6.7,
+        6.5,
+        6.3,
+        6.5,
+        5.3
+      ]
+    },
+    {
+      "text": "one word again and again",
+      "first_us": [
+        52.4,
+        54.7,
+        53.55,
+        54.6,
+        49.05,
+        54.5,
+        51.4
+      ],
+      "now_us": [
+        194.0,
+        201.75,
+        199.2,
+        200.75,
+        189.7,
+        201.35,
+        197.45
+      ]
+    },
+    {
+      "text": "the harmless texts of the test set",
+      "first_us": [
+        130.4,
+        127.4,
+        126.35,
+        128.2,
+        128.7,
+        127.7,
+        132.05
+      ],
+      "now_us": [
+        167.95,
+        169.1,
+        164.75,
+        170.2,
+        170.15,
+        167.3,
+        175.45
+      ]
+    },
+    {
+      "text": "random ids of 24 characters",
+      "first_us": [
+        423.7,
+        422.4,
+        424.4,
+        421.5,
+        420.4,
+        402.1,
+        428.5
+      ],
+      "now_us": [
+        257.85,
+        259.35,
+        262.15,
+        257.65,
+        257.8,
+        245.65,
+        264.65
+      ]
+    }
+  ]
+}
