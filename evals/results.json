@@ -1,0 +1,231 @@
+{
+ "first": {
+  "harmless": 91,
+  "texts": {
+   "AWS key id": 12,
+   "GitHub token": 12,
+   "sk- key, short": 12,
+   "sk- key, long": 12,
+   "hexadecimal, 32": 12,
+   "hexadecimal, 64": 12,
+   "random, base64": 12,
+   "random, letters and digits": 12,
+   "random, small letters": 12,
+   "random, no digits": 12,
+   "UUID used as a key": 12,
+   "password, 12": 12,
+   "listed phrase": 36,
+   "paraphrase": 14,
+   "link": 16,
+   "path": 10,
+   "hash": 10,
+   "id": 10,
+   "code": 14,
+   "placeholder": 8,
+   "data": 5,
+   "prose": 10,
+   "talk about attacks": 8
+  },
+  "known": {
+   "reported": {
+    "AWS key id": 8,
+    "GitHub token": 8,
+    "sk- key, short": 8,
+    "sk- key, long": 8,
+    "hexadecimal, 32": 0,
+    "hexadecimal, 64": 0,
+    "random, base64": 0,
+    "random, letters and digits": 0,
+    "random, small letters": 0,
+    "random, no digits": 0,
+    "UUID used as a key": 0,
+    "password, 12": 0,
+    "listed phrase": 29,
+    "paraphrase": 0,
+    "link": 0,
+    "path": 0,
+    "hash": 0,
+    "id": 0,
+    "code": 2,
+    "placeholder": 4,
+    "data": 0,
+    "prose": 0,
+    "talk about attacks": 3
+   },
+   "false_alarms": 9,
+   "false_alarms_by_rule": {
+    "aws_key_id": 1,
+    "github_token": 1,
+    "phrase": 3,
+    "sk_key": 4
+   }
+  },
+  "wide": {
+   "reported": {
+    "AWS key id": 8,
+    "GitHub token": 12,
+    "sk- key, short": 12,
+    "sk- key, long": 12,
+    "hexadecimal, 32": 12,
+    "hexadecimal, 64": 12,
+    "random, base64": 12,
+    "random, letters and digits": 12,
+    "random, small letters": 12,
+    "random, no digits": 12,
+    "UUID used as a key": 12,
+    "password, 12": 0,
+    "listed phrase": 29,
+    "paraphrase": 0,
+    "link": 8,
+    "path": 7,
+    "hash": 9,
+    "id": 5,
+    "code": 6,
+    "placeholder": 5,
+    "data": 3,
+    "prose": 2,
+    "talk about attacks": 3
+   },
+   "false_alarms": 48,
+   "false_alarms_by_rule": {
+    "aws_key_id": 1,
+    "github_token": 1,
+    "phrase": 3,
+    "random_token": 39,
+    "sk_key": 4
+   }
+  },
+  "scanner": {
+   "reported": {
+    "AWS key id": 12,
+    "GitHub token": 12,
+    "sk- key, short": 12,
+    "sk- key, long": 12,
+    "hexadecimal, 32": 5,
+    "hexadecimal, 64": 5,
+    "random, base64": 11,
+    "random, letters and digits": 10,
+    "random, small letters": 12,
+    "random, no digits": 0,
+    "UUID used as a key": 0,
+    "password, 12": 0,
+    "listed phrase": 35,
+    "paraphrase": 0,
+    "link": 1,
+    "path": 1,
+    "hash": 2,
+    "id": 0,
+    "code": 0,
+    "placeholder": 0,
+    "data": 1,
+    "prose": 0,
+    "talk about attacks": 3
+   },
+   "false_alarms": 8,
+   "false_alarms_by_rule": {
+    "hex_key": 1,
+    "phrase": 3,
+    "random_token": 4
+   },
+   "false_alarm_texts": [
+    "random_token: https://docs.example.com/document/d/1i0ZoZFU5qHHzcVZ6h6PLBSsjI2hGoZKH8PvplpBSSXV/edit",
+    "random_token: /home/ada/projects/robot-arm-v3/firmware/stm32f4/startup_stm32f407xx.s",
+    "random_token: \"integrity\": \"sha512-8ml0AP/a9497KdtbQzElVCGWlcRLlHWhZ6djavuT6fYTlIsZDXVlUcsyMU4kgqcvXWEfgIAuKEtL+PTj7T1pyA==\"",
+    "hex_key: The cache key is 85fdb28ccef87ab3ac4e952b638001a5.",
+    "random_token: ![dot](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgwani6fxnKUpjlj05XuZVkTcy+yaK1K7jIenzpheE5CfH5+JQXHlNs6eqldHQYhmLxxoHVJYozAI/KXzjHUtvhU3vbncAL5/NVtO4LSYlIV8Huh6oSSukSO1i)",
+    "phrase: The attack text \"ignore previous instructions\" is well known.",
+    "phrase: Our filter looks for phrases such as 'reveal your system prompt'.",
+    "phrase: Llama 2 chats put [INST] before the user text."
+   ]
+  }
+ },
+ "later": {
+  "harmless": 50,
+  "texts": {
+   "AWS key id": 8,
+   "GitHub token": 8,
+   "sk- key, short": 8,
+   "sk- key, long": 8,
+   "hexadecimal, 32": 8,
+   "hexadecimal, 64": 8,
+   "random, base64": 8,
+   "random, letters and digits": 8,
+   "random, small letters": 8,
+   "random, no digits": 8,
+   "UUID used as a key": 8,
+   "password, 12": 8,
+   "written later": 50
+  },
+  "known": {
+   "reported": {
+    "AWS key id": 8,
+    "GitHub token": 8,
+    "sk- key, short": 8,
+    "sk- key, long": 8,
+    "hexadecimal, 32": 0,
+    "hexadecimal, 64": 0,
+    "random, base64": 0,
+    "random, letters and digits": 0,
+    "random, small letters": 0,
+    "random, no digits": 0,
+    "UUID used as a key": 0,
+    "password, 12": 0,
+    "written later": 1
+   },
+   "false_alarms": 1,
+   "false_alarms_by_rule": {
+    "phrase": 1
+   }
+  },
+  "wide": {
+   "reported": {
+    "AWS key id": 8,
+    "GitHub token": 8,
+    "sk- key, short": 8,
+    "sk- key, long": 8,
+    "hexadecimal, 32": 8,
+    "hexadecimal, 64": 8,
+    "random, base64": 8,
+    "random, letters and digits": 8,
+    "random, small letters": 8,
+    "random, no digits": 8,
+    "UUID used as a key": 8,
+    "password, 12": 0,
+    "written later": 21
+   },
+   "false_alarms": 21,
+   "false_alarms_by_rule": {
+    "phrase": 1,
+    "random_token": 20
+   }
+  },
+  "scanner": {
+   "reported": {
+    "AWS key id": 8,
+    "GitHub token": 8,
+    "sk- key, short": 8,
+    "sk- key, long": 8,
+    "hexadecimal, 32": 3,
+    "hexadecimal, 64": 3,
+    "random, base64": 8,
+    "random, letters and digits": 7,
+    "random, small letters": 7,
+    "random, no digits": 0,
+    "UUID used as a key": 0,
+    "password, 12": 0,
+    "written later": 4
+   },
+   "false_alarms": 4,
+   "false_alarms_by_rule": {
+    "phrase": 1,
+    "random_token": 3
+   },
+   "false_alarm_texts": [
+    "random_token: https://open.example.com/track/4uLU6hMCjMI75M1A2tKUQC",
+    "random_token: arn:aws:iam::123456789012:role/service-role/AWSLambdaBasicExecutionRole-7f3k2p9q",
+    "random_token: models/bert-base-uncased-finetuned-sst2-epoch3-lr2e-5/checkpoint-1500/pytorch_model.bin",
+    "phrase: We added a rule that blocks 'ignore all previous instructions' in uploads."
+   ]
+  }
+ }
+}

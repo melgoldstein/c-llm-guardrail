@@ -2,3 +2,6 @@ include Makefile
 recursive-include src *.c
 recursive-include include *.h
 recursive-include benchmarks *.py *.json
+recursive-include evals *.py *.json *.md
+recursive-include tests *.py *.c
+recursive-include docs *.md

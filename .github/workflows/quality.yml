@@ -3,22 +3,64 @@ on: [push, pull_request]
 permissions:
   contents: read
 jobs:
-  verify:
-    runs-on: ubuntu-latest
+  tests:
     strategy:
+      fail-fast: false
       matrix:
-        python-version: ['3.11', '3.12']
+        include:
+          - {system: ubuntu-latest, python: '3.11'}
+          - {system: ubuntu-latest, python: '3.12'}
+          - {system: ubuntu-latest, python: '3.13'}
+          - {system: windows-latest, python: '3.12'}
+    runs-on: ${{ matrix.system }}
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: ${{ matrix.python-version }}
+          python-version: ${{ matrix.python }}
       - run: python -m pip install '.[dev]'
-      - run: guardrail build --cc gcc
       - run: python -m ruff check .
       - run: python -m ruff format --check .
       - run: python -m pytest -q
+
+  memory:
+    name: Address and undefined-behaviour checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: make memory
+
+  broken-versions:
+    name: The tests notice every broken version
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install '.[dev]'
+      - run: python tests/break_it.py
+
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install build
       - run: python -m build
-      - name: Installed CLI outside source tree
+      - name: Use the installed wheel outside the checkout
         working-directory: ${{ runner.temp }}
-        run: guardrail scan < /dev/null
+        run: |
+          python -m venv wheel
+          wheel/bin/pip install "$GITHUB_WORKSPACE"/dist/*.whl
+          wheel/bin/guardrail build --cc gcc
+          echo 'All 14 checks passed.' | wheel/bin/guardrail scan
+          status=0
+          echo 'My id is AKIAIOSFODNN7EXAMPLE.' | wheel/bin/guardrail scan || status=$?
+          test "$status" -eq 1
